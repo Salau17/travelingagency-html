@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Yazah Logistics</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="nav-logo">Y</span>
+      <div>
+        <h1>Yazah Logistics</h1>
+        <p>Dashboard</p>
+      </div>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="dashboard.html" class="active">Dashboard</a></li>
+      <li><a href="tracking.html">Track</a></li>
+      <li><a href="#services">Our Service</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="dashboard-layout">
+    <section class="dashboard-hero">
+      <div>
+        <p class="eyebrow">Admin overview</p>
+        <h2>Yazah Logistics operations dashboard</h2>
+        <p>Review live shipment performance, discover service offerings, and manage customer contact info from a single page.</p>
+      </div>
+      <button class="btn btn-primary" onclick="location.href='tracking.html'">Track Shipment</button>
+    </section>
+
+    <section class="stats-grid dashboard-stats">
+      <article class="stat-card">
+        <h3 id="totalShipments">0</h3>
+        <p>Total Shipments</p>
+      </article>
+      <article class="stat-card">
+        <h3 id="delivered">0</h3>
+        <p>Delivered</p>
+      </article>
+      <article class="stat-card">
+        <h3 id="inTransit">0</h3>
+        <p>In Transit</p>
+      </article>
+      <article class="stat-card">
+        <h3 id="pending">0</h3>
+        <p>Pending</p>
+      </article>
+    </section>
+
+    <section class="dashboard-cards">
+      <article class="dashboard-card about-card">
+        <h3>About Me</h3>
+        <p id="aboutDescription">Loading company overview...</p>
+      </article>
+      <article class="dashboard-card contact-card" id="contact">
+        <h3>Contact Me</h3>
+        <p>Email: <span id="contactEmail">support@yazahlogistics.com</span></p>
+        <p>Phone: <span id="contactPhone">+971 55 123 4567</span></p>
+        <p>Location: <span id="contactLocation">Dubai, UAE</span></p>
+      </article>
+      <article class="dashboard-card service-card" id="services">
+        <h3>Our Service</h3>
+        <div id="servicesList" class="dashboard-list"></div>
+      </article>
+      <article class="dashboard-card solution-card">
+        <h3>Solution</h3>
+        <p id="solutionSummary">Loading solution details...</p>
+      </article>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

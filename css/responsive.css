@@ -1,0 +1,56 @@
+@media (max-width: 800px) {
+  .navbar {
+    padding: 18px 24px;
+  }
+
+  .nav-menu {
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  .hero,
+  .tracking-hero,
+  .contact-section,
+  .workflow-grid,
+  .stats-grid,
+  .dashboard-stats,
+  .dashboard-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 56px 24px 40px;
+  }
+
+  .section,
+  .tracking-result,
+  .tracking-empty,
+  .dashboard-layout {
+    padding: 40px 24px;
+  }
+
+  .nav-brand h1 {
+    font-size: 1rem;
+  }
+
+  .hero-copy h2,
+  .tracking-content h2 {
+    font-size: 2.25rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero-actions,
+  .tracking-form,
+  .contact-grid {
+    display: grid;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}

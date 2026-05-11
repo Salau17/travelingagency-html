@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Track Shipment | Yazah Logistics</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/tracking.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="nav-logo">Y</span>
+      <div>
+        <h1>Yazah Logistics</h1>
+        <p>Shipment tracking</p>
+      </div>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="tracking.html" class="active">Track</a></li>
+      <li><a href="dashboard.html#services">Our Service</a></li>
+      <li><a href="dashboard.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="tracking-hero">
+    <div class="tracking-content">
+      <h2>Track your shipment in seconds.</h2>
+      <p>Enter your tracking code and receive the latest status updates, route progress, and estimated delivery.</p>
+      <div class="tracking-form">
+        <input type="text" id="trackingInput" placeholder="Enter tracking number e.g. SHP-001234">
+        <button class="btn btn-primary" id="trackBtn">Track Now</button>
+      </div>
+    </div>
+    <div class="tracking-panel">
+      <div class="tracking-summary">
+        <p>Shipment value drivers</p>
+        <ul>
+          <li>Live status refresh</li>
+          <li>Predictive delivery date</li>
+          <li>Route milestone timeline</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="tracking-result" id="resultSection" hidden>
+    <div class="result-card">
+      <div class="result-header">
+        <div>
+          <p>Tracking ID</p>
+          <h3 id="resultId">-</h3>
+        </div>
+        <div class="status-chip" id="resultStatus">-</div>
+      </div>
+      <div class="result-grid">
+        <div>
+          <span>Sender</span>
+          <p id="resultSender">-</p>
+        </div>
+        <div>
+          <span>Receiver</span>
+          <p id="resultReceiver">-</p>
+        </div>
+        <div>
+          <span>Origin</span>
+          <p id="resultOrigin">-</p>
+        </div>
+        <div>
+          <span>Destination</span>
+          <p id="resultDestination">-</p>
+        </div>
+        <div>
+          <span>Weight</span>
+          <p id="resultWeight">-</p>
+        </div>
+        <div>
+          <span>Estimated Delivery</span>
+          <p id="resultDelivery">-</p>
+        </div>
+      </div>
+      <div class="timeline" id="timeline"></div>
+    </div>
+  </section>
+
+  <section class="tracking-empty" id="emptySection">
+    <p>Use a valid tracking number like <strong>SHP-001234</strong> to see shipment details.</p>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Yazah Logistics. Built for modern logistics teams.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="js/tracking.js"></script>
+</body>
+</html>
